@@ -1,0 +1,27 @@
+# Build output
+target/
+**/target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Compiled classes
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
